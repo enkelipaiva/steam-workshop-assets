@@ -17,7 +17,7 @@ steam-workshop-assets/
 반드시 `raw.githubusercontent.com` 직링크와 소문자 `[img]` 태그를 사용하세요.
 
 ```bbcode
-[img]https://raw.githubusercontent.com/enkelipaiva/steam-workshop-assets/main/bubbleshapes/speech-bubble-preview.webp[/img]
+[img]https://raw.githubusercontent.com/enkelipaiva/steam-workshop-assets/refs/heads/main/bubbleshapes/speech-bubble-preview.webp[/img]
 ```
 
 ## 주의사항
