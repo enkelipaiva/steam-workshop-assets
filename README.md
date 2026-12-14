@@ -9,7 +9,9 @@ Steam 창작마당(Steam Workshop) 모드 설명 페이지에 삽입할 공개 �
 ```text
 steam-workshop-assets/
 └── bubbleshapes/
-    └── speech-bubble-preview.webp
+    ├── speech-bubble-preview.webp
+    ├── icon-bubble-preview-1.webp
+    └── icon-bubble-preview-2.webp
 ```
 
 ## 스팀 창작마당 BBCode 사용법
