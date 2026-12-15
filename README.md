@@ -11,7 +11,8 @@ steam-workshop-assets/
 └── bubbleshapes/
     ├── speech-bubble-preview.webp
     ├── icon-bubble-preview-1.webp
-    └── icon-bubble-preview-2.webp
+    ├── icon-bubble-preview-2.webp
+    └── bubble-styles-preview.webp
 ```
 
 ## 스팀 창작마당 BBCode 사용법
